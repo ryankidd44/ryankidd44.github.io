@@ -1,6 +1,14 @@
 # Talks, podcasts, and presentations
 # Most recent first
 
+- title: "MTS: Ryan Kidd"
+  type: "Podcast"
+  url: "https://www.mts.now/guests/ryan_kidd44"
+  description: "An interview on MTSLive about MATS and AI safety field-building"
+  source: "Monitoring the Situation"
+  image: "mtslive_logo.jpeg"
+  date: "2026-11-24"
+
 - title: "Inside the Race to Train People to Make AI Safe"
   type: "Podcast"
   url: "https://www.youtube.com/watch?v=fqCKS6U3S68"
