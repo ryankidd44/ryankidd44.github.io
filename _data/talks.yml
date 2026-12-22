@@ -1,12 +1,20 @@
 # Talks, podcasts, and presentations
 # Most recent first
 
+- title: "Only Akshyae: We are 100x under-resourced for the coming AI crisis"
+  type: "Podcast"
+  url: "https://www.youtube.com/watch?v=DS3Zecpv7YE"
+  description: "If AI were treated like cybersecurity, 15% of the people building it would work on safety. Today it is about 0.1%. Ryan Kidd thinks we are 10 to 100 times short of the people we need. (Recorded in August 2026)"
+  source: "Only Akshyae"
+  image: "/images/talks/only_akshyae.webp"
+  date: "2026-12-20"
+
 - title: "MTS: Ryan Kidd"
   type: "Podcast"
   url: "https://www.mts.now/guests/ryan_kidd44"
   description: "An interview on MTSLive about MATS and AI safety field-building"
   source: "Monitoring the Situation"
-  image: "mtslive_logo.jpeg"
+  image: "/images/talks/mtslive_logo.jpeg"
   date: "2026-11-24"
 
 - title: "Inside the Race to Train People to Make AI Safe"
